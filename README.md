@@ -1,5 +1,7 @@
 # Viva Shoes — Idempotent Order System
 
+**Live Demo:** https://glistening-sprite-4a755f.netlify.app/
+
 A clean, responsive React.js (Vite + Tailwind CSS) e-commerce storefront backed by PHP + MySQL (XAMPP) that strictly prevents duplicate orders across double-clicks, slow networks, page reloads, and concurrent race conditions.
 
 ## 3-Layer Duplicate Order Protection
